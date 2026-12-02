@@ -6,17 +6,24 @@
   <title>Seofi Terms of Use</title>
   <link rel="icon" href="/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/style.css">
+  <script src="/lang.js"></script>
 </head>
 <body>
-  <header>
-    <a class="brand" href="/"><img src="/icon.png" alt="">Seofi</a>
-    <nav class="lang"><a href="#fr">Français</a></nav>
+  <header class="top">
+    <a class="brand" href="/"><span class="tile" aria-hidden="true">S</span>Seofi</a>
+    <div class="lang-switch" role="group" aria-label="Language / Langue">
+      <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-set-lang="fr" aria-pressed="false">FR</button>
+    </div>
   </header>
-  <main>
-    <h1>Terms of Use</h1>
-    <p class="updated">Last updated: December 2, 2026</p>
+  <div class="page-head">
+    <h1><span lang="en">Terms of Use</span><span lang="fr">Conditions d'utilisation</span></h1>
+    <p class="updated"><span lang="en">Last updated: December 2, 2026</span><span lang="fr">Dernière mise à jour : 2 décembre 2026</span></p>
+  </div>
+  <main class="doc">
+    <section lang="en">
     <p>Seofi is an app to train your reasoning. It is published by <strong>Seofi SASU</strong>. Contact: <a href="mailto:support@seofiapp.com">support@seofiapp.com</a>. By using Seofi, you accept these terms.</p>
 
     <h2>Using Seofi</h2>
@@ -52,11 +59,8 @@
 
     <h2>Law</h2>
     <p>These terms are governed by French law. If there's a disagreement, write to us first at <a href="mailto:support@seofiapp.com">support@seofiapp.com</a>.</p>
-
-    <hr>
-    <section id="fr" lang="fr">
-      <h1>Conditions d'utilisation</h1>
-      <p class="updated">Dernière mise à jour : 2 décembre 2026</p>
+    </section>
+    <section lang="fr">
       <p>Seofi est une app pour entraîner votre raisonnement. Elle est éditée par <strong>Seofi SASU</strong>. Contact : <a href="mailto:support@seofiapp.com">support@seofiapp.com</a>. En utilisant Seofi, vous acceptez ces conditions.</p>
 
       <h2>Utiliser Seofi</h2>
@@ -96,8 +100,9 @@
   </main>
   <footer>
     <a href="/">Seofi</a>
-    <a href="/privacy/">Privacy · Confidentialité</a>
-    <p>© 2026 Seofi SASU</p>
+    <a href="/privacy/"><span lang="en">Privacy Policy</span><span lang="fr">Confidentialité</span></a>
+    <a href="mailto:support@seofiapp.com">support@seofiapp.com</a>
+    <span class="copy">© 2026 Seofi SASU</span>
   </footer>
 </body>
 </html>

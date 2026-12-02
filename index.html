@@ -4,37 +4,81 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Seofi</title>
-  <meta name="description" content="Seofi trains your reasoning, a few minutes a day. No ads, no AI doing the thinking for you.">
+  <meta name="description" content="Stay sharp. Think for yourself. A few reasoning questions a day, solved alone, no AI.">
   <link rel="icon" href="/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/style.css">
+  <script src="/lang.js"></script>
 </head>
 <body>
-  <header>
-    <a class="brand" href="/"><img src="/icon.png" alt="">Seofi</a>
-    <nav class="lang"><a href="#fr">Français</a></nav>
+  <header class="top">
+    <a class="brand" href="/"><span class="tile" aria-hidden="true">S</span>Seofi</a>
+    <div class="lang-switch" role="group" aria-label="Language / Langue">
+      <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-set-lang="fr" aria-pressed="false">FR</button>
+    </div>
   </header>
-  <main>
-    <section class="hero">
-      <img src="/icon.png" alt="Seofi">
-      <h1>Train your reasoning.</h1>
-      <p>Short daily lessons of logic, numbers and estimation. Every answer is yours: no ads, no AI doing the thinking for you.</p>
-    </section>
-    <div class="card">Coming soon on the App Store and Google Play.</div>
 
-    <hr>
-    <section id="fr" lang="fr" class="hero">
-      <h1>Entraînez votre raisonnement.</h1>
-      <p>De courtes leçons quotidiennes de logique, de chiffres et d'estimation. Chaque réponse est la vôtre : pas de pub, pas d'IA qui pense à votre place.</p>
+  <main>
+    <div class="hero-panel" aria-hidden="true">
+      <span class="confetti" style="left:30%;top:10%;background:var(--pink);--r:-20deg"></span>
+      <span class="confetti" style="left:62%;top:8%;background:var(--energy-dark);--r:15deg;animation-delay:-2s"></span>
+      <span class="confetti" style="left:84%;top:58%;background:var(--blue);--r:-30deg;animation-delay:-1s"></span>
+      <span class="confetti" style="left:22%;top:62%;background:var(--primary);--r:25deg;animation-delay:-3s"></span>
+      <span class="confetti" style="left:70%;top:86%;background:var(--streak);--r:10deg;animation-delay:-4s"></span>
+      <span class="chip c1">2, 6, 12, 20, … ?</span>
+      <span class="chip c2"><span lang="en">Spot the flaw</span><span lang="fr">Trouve la faille</span></span>
+      <span class="chip c3"><span lang="en">All bloops are razzies…</span><span lang="fr">Tous les bloops sont des razzies…</span></span>
+      <span class="chip c4"><span lang="en">0 AI</span><span lang="fr">0 IA</span></span>
+      <span class="tile">S</span>
+    </div>
+
+    <section class="intro">
+      <h1><span lang="en">Stay sharp.<br>Think for yourself.</span><span lang="fr">Reste vif.<br>Pense par toi-même.</span></h1>
+      <p lang="en">A few reasoning questions a day. You solve them alone, no AI. The thinking is all yours.</p>
+      <p lang="fr">Quelques questions de raisonnement par jour. Tu les résous seul, sans IA. La réflexion est 100 % à toi.</p>
+      <span class="soon"><span lang="en">Coming soon on iPhone and Android</span><span lang="fr">Bientôt sur iPhone et Android</span></span>
     </section>
-    <div class="card" lang="fr">Bientôt sur l'App Store et Google Play.</div>
+
+    <section class="cards">
+      <div class="card">
+        <div class="big"><span lang="en">0 AI</span><span lang="fr">0 IA</span></div>
+        <div class="label"><span lang="en">All yours</span><span lang="fr">Tout vient de toi</span></div>
+        <p lang="en">Every answer comes from your own head.</p>
+        <p lang="fr">Chaque réponse sort de ta tête.</p>
+      </div>
+      <div class="card">
+        <div class="big">0</div>
+        <div class="label"><span lang="en">Ads</span><span lang="fr">Pub</span></div>
+        <p lang="en">Your attention is the point.</p>
+        <p lang="fr">Ton attention, c'est tout l'enjeu.</p>
+      </div>
+      <div class="card">
+        <div class="big">2:41</div>
+        <div class="label"><span lang="en">A lesson</span><span lang="fr">Une leçon</span></div>
+        <p lang="en">A few minutes, any time of day.</p>
+        <p lang="fr">Quelques minutes, quand tu veux.</p>
+      </div>
+    </section>
+    <div class="streak-wrap">
+      <div class="streak-card">
+        <span class="flame" aria-hidden="true">🔥</span>
+        <div>
+          <strong lang="en">Build a streak</strong><strong lang="fr">Construis ta série</strong>
+          <span lang="en">Come back tomorrow to keep it going.</span>
+          <span lang="fr">Reviens demain pour la garder.</span>
+        </div>
+      </div>
+    </div>
   </main>
+
   <footer>
-    <a href="/privacy/">Privacy · Confidentialité</a>
-    <a href="/terms/">Terms · Conditions</a>
+    <a href="/privacy/"><span lang="en">Privacy Policy</span><span lang="fr">Confidentialité</span></a>
+    <a href="/terms/"><span lang="en">Terms of Use</span><span lang="fr">Conditions d'utilisation</span></a>
     <a href="mailto:support@seofiapp.com">support@seofiapp.com</a>
-    <p>© 2026 Seofi SASU</p>
+    <span class="copy">© 2026 Seofi SASU</span>
   </footer>
 </body>
 </html>

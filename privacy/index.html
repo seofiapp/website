@@ -6,17 +6,24 @@
   <title>Seofi Privacy Policy</title>
   <link rel="icon" href="/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/style.css">
+  <script src="/lang.js"></script>
 </head>
 <body>
-  <header>
-    <a class="brand" href="/"><img src="/icon.png" alt="">Seofi</a>
-    <nav class="lang"><a href="#fr">Français</a></nav>
+  <header class="top">
+    <a class="brand" href="/"><span class="tile" aria-hidden="true">S</span>Seofi</a>
+    <div class="lang-switch" role="group" aria-label="Language / Langue">
+      <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-set-lang="fr" aria-pressed="false">FR</button>
+    </div>
   </header>
-  <main>
-    <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: December 2, 2026</p>
+  <div class="page-head">
+    <h1><span lang="en">Privacy Policy</span><span lang="fr">Politique de confidentialité</span></h1>
+    <p class="updated"><span lang="en">Last updated: December 2, 2026</span><span lang="fr">Dernière mise à jour : 2 décembre 2026</span></p>
+  </div>
+  <main class="doc">
+    <section lang="en">
     <p>Seofi is published by <strong>Seofi SASU</strong> ("we"). We are responsible for your personal data. Contact: <a href="mailto:support@seofiapp.com">support@seofiapp.com</a>.</p>
 
     <h2>What we collect</h2>
@@ -58,11 +65,8 @@
 
     <h2>Changes</h2>
     <p>If this policy changes, we'll update this page and its date.</p>
-
-    <hr>
-    <section id="fr" lang="fr">
-      <h1>Politique de confidentialité</h1>
-      <p class="updated">Dernière mise à jour : 2 décembre 2026</p>
+    </section>
+    <section lang="fr">
       <p>Seofi est édité par <strong>Seofi SASU</strong> (« nous »). Nous sommes responsables de vos données personnelles. Contact : <a href="mailto:support@seofiapp.com">support@seofiapp.com</a>.</p>
 
       <h2>Ce que nous collectons</h2>
@@ -108,8 +112,9 @@
   </main>
   <footer>
     <a href="/">Seofi</a>
-    <a href="/terms/">Terms · Conditions</a>
-    <p>© 2026 Seofi SASU</p>
+    <a href="/terms/"><span lang="en">Terms of Use</span><span lang="fr">Conditions d'utilisation</span></a>
+    <a href="mailto:support@seofiapp.com">support@seofiapp.com</a>
+    <span class="copy">© 2026 Seofi SASU</span>
   </footer>
 </body>
 </html>
